@@ -131,3 +131,5 @@ Yahoo Finance (AAPL Data)
 ---
 
 *Project built with Python | TensorFlow/Keras | Yahoo Finance Data*
+*Arvind Kumar MBA Business Analytics**
+Chandigarh University Uttar Pradesh
